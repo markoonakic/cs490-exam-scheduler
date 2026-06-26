@@ -1,0 +1,51 @@
+algorithm,exam_id,course_code,course_name,registered_students,period_id,day,day_name,slot,room_id,room_name,capacity,room_capacity
+greedy,EX001,CS101,Uvod u programiranje,21,P09,3,Wednesday,1,RM07,Laboratorija D1,22,22
+greedy,EX002,CS102,Matematika 1,19,P08,2,Tuesday,4,RM08,Laboratorija D2,20,20
+greedy,EX003,CS103,Matematika 2,23,P16,4,Thursday,4,RM01,Racunarski kabinet A1,24,24
+greedy,EX004,CS104,Diskretne strukture,23,P01,1,Monday,1,RM01,Racunarski kabinet A1,24,24
+greedy,EX005,CS105,Osnove informacionih sistema,23,P05,2,Tuesday,1,RM01,Racunarski kabinet A1,24,24
+greedy,EX006,CS106,Arhitektura racunara,20,P02,1,Monday,2,RM01,Racunarski kabinet A1,24,24
+greedy,EX007,CS107,Programiranje 2,23,P18,5,Friday,2,RM01,Racunarski kabinet A1,24,24
+greedy,EX008,CS108,Verovatnoca i statistika,21,P20,5,Friday,4,RM07,Laboratorija D1,22,22
+greedy,EX009,CS109,Operativni sistemi,20,P06,2,Tuesday,2,RM08,Laboratorija D2,20,20
+greedy,EX010,CS110,Baze podataka,21,P14,4,Thursday,2,RM01,Racunarski kabinet A1,24,24
+greedy,EX011,CS111,Objektno orijentisano programiranje,24,P12,3,Wednesday,4,RM01,Racunarski kabinet A1,24,24
+greedy,EX012,CS112,Web tehnologije,27,P11,3,Wednesday,3,RM02,Racunarski kabinet A2,28,28
+greedy,EX013,CS201,Algoritmi i strukture podataka,18,P12,3,Wednesday,4,RM08,Laboratorija D2,20,20
+greedy,EX014,CS202,Softversko inzenjerstvo,22,P07,2,Tuesday,3,RM07,Laboratorija D1,22,22
+greedy,EX015,CS203,Racunarske mreze,13,P20,5,Friday,4,RM08,Laboratorija D2,20,20
+greedy,EX016,CS204,Interakcija covek racunar,19,P03,1,Monday,3,RM08,Laboratorija D2,20,20
+greedy,EX017,CS205,Internet programiranje,27,P17,5,Friday,1,RM02,Racunarski kabinet A2,28,28
+greedy,EX018,CS206,Projektovanje baza podataka,22,P19,5,Friday,3,RM07,Laboratorija D1,22,22
+greedy,EX019,CS207,Analiza i dizajn sistema,22,P02,1,Monday,2,RM07,Laboratorija D1,22,22
+greedy,EX020,CS208,Programski jezici,21,P08,2,Tuesday,4,RM07,Laboratorija D1,22,22
+greedy,EX021,CS209,Mobilno programiranje,17,P15,4,Thursday,3,RM08,Laboratorija D2,20,20
+greedy,EX022,CS210,Uvod u vestacku inteligenciju,20,P14,4,Thursday,2,RM08,Laboratorija D2,20,20
+greedy,EX023,CS211,Sigurnost informacionih sistema,24,P13,4,Thursday,1,RM01,Racunarski kabinet A1,24,24
+greedy,EX024,CS212,Distribuirani sistemi,24,P10,3,Wednesday,2,RM01,Racunarski kabinet A1,24,24
+greedy,EX025,CS213,Numericke metode,23,P04,1,Monday,4,RM01,Racunarski kabinet A1,24,24
+greedy,EX026,CS301,Masinsko ucenje,18,P18,5,Friday,2,RM08,Laboratorija D2,20,20
+greedy,EX027,CS302,Data mining,27,P01,1,Monday,1,RM02,Racunarski kabinet A2,28,28
+greedy,EX028,CS303,Optimizacioni algoritmi,16,P04,1,Monday,4,RM08,Laboratorija D2,20,20
+greedy,EX029,CS304,Teorija grafova,18,P17,5,Friday,1,RM08,Laboratorija D2,20,20
+greedy,EX030,CS305,Cloud racunarstvo,29,P05,2,Tuesday,1,RM06,Ucionica C3,32,32
+greedy,EX031,CS306,DevOps osnove,19,P16,4,Thursday,4,RM08,Laboratorija D2,20,20
+greedy,EX032,CS307,Obrada prirodnog jezika,24,P07,2,Tuesday,3,RM01,Racunarski kabinet A1,24,24
+greedy,EX033,CS308,Prepoznavanje obrazaca,29,P20,5,Friday,4,RM06,Ucionica C3,32,32
+greedy,EX034,CS309,Napredne baze podataka,20,P11,3,Wednesday,3,RM08,Laboratorija D2,20,20
+greedy,EX035,CS310,Softverska arhitektura,19,P03,1,Monday,3,RM07,Laboratorija D1,22,22
+greedy,EX036,CS311,Analitika podataka,24,P09,3,Wednesday,1,RM01,Racunarski kabinet A1,24,24
+greedy,EX037,CS312,Vizuelizacija podataka,19,P13,4,Thursday,1,RM08,Laboratorija D2,20,20
+greedy,EX038,CS401,Projektovanje inteligentnih sistema,16,P14,4,Thursday,2,RM07,Laboratorija D1,22,22
+greedy,EX039,CS402,Napredna vestacka inteligencija,19,P04,1,Monday,4,RM07,Laboratorija D1,22,22
+greedy,EX040,CS403,Sistemi preporuke,18,P12,3,Wednesday,4,RM07,Laboratorija D1,22,22
+greedy,EX041,CS404,Planiranje i rasporedjivanje,17,P07,2,Tuesday,3,RM08,Laboratorija D2,20,20
+greedy,EX042,CS405,Robusna optimizacija,18,P03,1,Monday,3,RM01,Racunarski kabinet A1,24,24
+greedy,EX043,CS406,Multiagentni sistemi,21,P15,4,Thursday,3,RM07,Laboratorija D1,22,22
+greedy,EX044,CS407,Ekspertski sistemi,18,P19,5,Friday,3,RM08,Laboratorija D2,20,20
+greedy,EX045,CS408,Simulacija i modelovanje,17,P20,5,Friday,4,RM01,Racunarski kabinet A1,24,24
+greedy,EX046,CS409,Racunska inteligencija,15,P13,4,Thursday,1,RM07,Laboratorija D1,22,22
+greedy,EX047,CS410,Kvantitativna analiza podataka,20,P10,3,Wednesday,2,RM08,Laboratorija D2,20,20
+greedy,EX048,CS411,Upravljanje projektima,15,P02,1,Monday,2,RM08,Laboratorija D2,20,20
+greedy,EX049,CS412,Istrazivacke metode,15,P06,2,Tuesday,2,RM07,Laboratorija D1,22,22
+greedy,EX050,CS413,Projektna praksa,20,P17,5,Friday,1,RM07,Laboratorija D1,22,22

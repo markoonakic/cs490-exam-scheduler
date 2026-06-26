@@ -1,0 +1,11 @@
+room_id,room_name,capacity,has_computers
+RM01,Racunarski kabinet A1,24,true
+RM02,Racunarski kabinet A2,28,true
+RM03,Amfiteatar B1,120,false
+RM04,Ucionica C1,40,false
+RM05,Ucionica C2,36,false
+RM06,Ucionica C3,32,false
+RM07,Laboratorija D1,22,true
+RM08,Laboratorija D2,20,true
+RM09,Amfiteatar E1,90,false
+RM10,Seminarska sala F1,26,false

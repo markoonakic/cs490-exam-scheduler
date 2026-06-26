@@ -1,0 +1,130 @@
+CS490 - Projektni zahtevi
+Tema: Inteligentni sistem za generisanje rasporeda ispita primenom algoritama pretrazivanja i optimizacije
+Student: Marko Nakic
+
+1. Opis problema
+
+Problem je automatsko generisanje rasporeda ispita za fakultetski ispitni rok. Sistem treba da rasporedi 50 ispita u ogranicen broj termina i ucionica, uz postovanje konflikata izmedju studenata i kapaciteta prostorija.
+
+Ulazni podaci su:
+- spisak ispita
+- spisak studenata
+- prijave studenata za ispite
+- spisak ucionica i kapaciteta
+
+Izlaz sistema je raspored u kome svaki ispit ima dodeljen termin i ucionicu, kao i evaluacija kvaliteta rasporeda.
+
+2. Prostor stanja
+
+Jedno stanje predstavlja skup dodela:
+
+exam_id -> (period_id, room_id)
+
+Svaki `period_id` pripada modelu od 5 dana i 4 termina dnevno, ukupno 20 termina. Svaki `room_id` pripada listi raspolozivih ucionica.
+
+Kompletno stanje sadrzi dodelu za svih 50 ispita. Delimicno stanje se koristi tokom konstruktivnog greedy rasporedjivanja.
+
+3. Pocetno stanje
+
+Za greedy algoritam pocetno stanje je prazan raspored.
+
+Za Hill Climbing i Simulated Annealing pocetno stanje je validan raspored dobijen greedy algoritmom. Time se optimizacija pokrece iz resenja koje vec zadovoljava hard ogranicenja.
+
+4. Ciljno stanje
+
+Ciljno stanje je validan raspored u kome:
+
+- svaki ispit ima tacno jedan termin
+- svaki ispit ima tacno jednu ucionicu
+- nema studentskih konflikata u istom terminu
+- nema preklapanja iste ucionice u istom terminu
+- kapacitet ucionice je dovoljan za broj prijavljenih studenata
+- ukupna soft kazna je sto manja
+
+5. Hard ogranicenja
+
+Hard ogranicenja moraju biti zadovoljena:
+
+1. Svi ispiti moraju biti rasporedjeni.
+2. Dva ispita koja imaju zajednicke studente ne smeju biti u istom terminu.
+3. Jedna ucionica ne sme biti dodeljena za vise ispita u istom terminu.
+4. Broj prijavljenih studenata ne sme biti veci od kapaciteta ucionice.
+5. Dodeljeni termin mora postojati u listi termina.
+6. Dodeljena ucionica mora postojati u listi ucionica.
+
+6. Soft ogranicenja i metrika kvaliteta
+
+Soft ogranicenja se koriste za poredjenje validnih rasporeda:
+
+- minimizovati broj ispita istih studenata u uzastopnim ili bliskim terminima
+- minimizovati broj ispita istih studenata istog dana
+- pratiti back-to-back opterecenje kao dodatnu metriku
+- pratiti prosecnu popunjenost ucionica
+
+Glavna cena rasporeda je:
+
+hard_violations * 1,000,000 + proximity_penalty + same_day_penalty
+
+Velika kazna za hard prekrsaje obezbedjuje da validnost bude vaznija od soft optimizacije.
+
+7. Algoritmi
+
+7.1. Greedy baseline
+
+- sortira ispite po tezini konflikata i broju prijava
+- prolazi kroz termine i ucionice
+- bira najbolju validnu lokalnu dodelu
+- daje deterministicki pocetni raspored
+
+7.2. Hill Climbing
+
+- pocinje od greedy rasporeda
+- pokusava pojedinacna pomeranja ispita
+- prihvata samo poteze koji smanjuju ukupnu cenu
+- koristi fiksno seme radi reproduktivnosti
+
+7.3. Simulated Annealing
+
+- pocinje od greedy rasporeda
+- generise slucajne validne poteze
+- ponekad prihvata losije poteze prema temperaturi
+- temperatura se postepeno smanjuje
+- koristi fiksno seme radi reproduktivnosti
+
+8. Arhitektura projekta
+
+Glavni moduli su:
+
+- `src/generate_dataset.py` - deterministicko generisanje sintetickog skupa podataka
+- `src/data_loader.py` - ucitavanje i validacija CSV podataka
+- `src/problem_definition.py` - periodi, matrica konflikata i sazetak problema
+- `src/evaluation.py` - provera hard ogranicenja i racunanje soft metrika
+- `src/algorithms.py` - greedy, Hill Climbing i Simulated Annealing algoritmi
+- `src/schedule_generator.py` - povezivanje ucitavanja, algoritama, evaluacije i CSV izlaza
+- `app/streamlit_app.py` - jednostavan interaktivni prikaz rezultata
+- `tests/` - unit testovi za podatke, model, evaluaciju, algoritme i izlaze
+- `notebooks/` - notebook prilozi za aktivnosti i finalni tok rada
+- `reports/` - tekstualni izvestaji po aktivnostima
+
+9. Funkcionalni zahtevi
+
+F1. Sistem ucitava podatke iz CSV fajlova u `data/raw/`.
+F2. Sistem proverava semu, jedinstvene identifikatore i reference izmedju tabela.
+F3. Sistem formira matricu konflikata na osnovu zajednickih studenata.
+F4. Sistem formira period model od 5 dana i 4 termina dnevno.
+F5. Sistem generise validan raspored greedy algoritmom.
+F6. Sistem poboljsava raspored Hill Climbing algoritmom.
+F7. Sistem generise dodatno resenje Simulated Annealing algoritmom.
+F8. Sistem evaluira hard ogranicenja i soft metrike.
+F9. Sistem upisuje rasporede i poredjenje algoritama u `data/processed/`.
+F10. Sistem poseduje unit testove za kljucne delove projekta.
+F11. Sistem ima notebook priloge za analizu, algoritme i evaluaciju.
+F12. Sistem ima Streamlit aplikaciju za pregled generisanih rezultata.
+
+10. Nefunkcionalni zahtevi
+
+- Resenje mora biti reproduktivno pomocu eksplicitnih semena.
+- Core implementacija koristi Python standardnu biblioteku.
+- Opcioni UI i test alat se instaliraju kroz `requirements.txt`.
+- Dokumentacija i korisnicki tekst su na srpskom latinici.
+- Kod, nazivi funkcija, promenljivih i komentari su na engleskom jeziku.

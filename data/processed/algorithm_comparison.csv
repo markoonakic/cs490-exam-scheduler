@@ -1,0 +1,4 @@
+algorithm,scheduled_exam_count,missing_exam_count,invalid_period_count,invalid_room_count,student_conflicts,room_conflicts,capacity_violations,proximity_penalty,same_day_penalty,back_to_back_penalty,average_room_utilization,total_cost,runtime_seconds
+greedy,50,0,0,0,0,0,0,1268,326,780,0.906547,1594,0.026314
+hill_climbing,50,0,0,0,0,0,0,1189,323,715,0.818079,1512,1.553362
+simulated_annealing,50,0,0,0,0,0,0,1211,325,705,0.628607,1536,0.15078

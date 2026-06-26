@@ -1,0 +1,51 @@
+exam_id,course_code,course_name,study_year,semester,exam_duration_minutes
+EX001,CS101,Uvod u programiranje,1,1,90
+EX002,CS102,Matematika 1,1,2,90
+EX003,CS103,Matematika 2,1,1,120
+EX004,CS104,Diskretne strukture,1,2,120
+EX005,CS105,Osnove informacionih sistema,1,1,120
+EX006,CS106,Arhitektura racunara,1,2,120
+EX007,CS107,Programiranje 2,1,1,90
+EX008,CS108,Verovatnoca i statistika,1,2,90
+EX009,CS109,Operativni sistemi,1,1,150
+EX010,CS110,Baze podataka,1,2,90
+EX011,CS111,Objektno orijentisano programiranje,1,1,90
+EX012,CS112,Web tehnologije,1,2,90
+EX013,CS201,Algoritmi i strukture podataka,2,1,120
+EX014,CS202,Softversko inzenjerstvo,2,2,120
+EX015,CS203,Racunarske mreze,2,1,90
+EX016,CS204,Interakcija covek racunar,2,2,120
+EX017,CS205,Internet programiranje,2,1,150
+EX018,CS206,Projektovanje baza podataka,2,2,120
+EX019,CS207,Analiza i dizajn sistema,2,1,150
+EX020,CS208,Programski jezici,2,2,120
+EX021,CS209,Mobilno programiranje,2,1,90
+EX022,CS210,Uvod u vestacku inteligenciju,2,2,120
+EX023,CS211,Sigurnost informacionih sistema,2,1,150
+EX024,CS212,Distribuirani sistemi,2,2,120
+EX025,CS213,Numericke metode,2,1,120
+EX026,CS301,Masinsko ucenje,3,1,120
+EX027,CS302,Data mining,3,2,120
+EX028,CS303,Optimizacioni algoritmi,3,1,120
+EX029,CS304,Teorija grafova,3,2,90
+EX030,CS305,Cloud racunarstvo,3,1,90
+EX031,CS306,DevOps osnove,3,2,150
+EX032,CS307,Obrada prirodnog jezika,3,1,90
+EX033,CS308,Prepoznavanje obrazaca,3,2,120
+EX034,CS309,Napredne baze podataka,3,1,120
+EX035,CS310,Softverska arhitektura,3,2,120
+EX036,CS311,Analitika podataka,3,1,90
+EX037,CS312,Vizuelizacija podataka,3,2,150
+EX038,CS401,Projektovanje inteligentnih sistema,4,1,90
+EX039,CS402,Napredna vestacka inteligencija,4,2,150
+EX040,CS403,Sistemi preporuke,4,1,90
+EX041,CS404,Planiranje i rasporedjivanje,4,2,120
+EX042,CS405,Robusna optimizacija,4,1,120
+EX043,CS406,Multiagentni sistemi,4,2,120
+EX044,CS407,Ekspertski sistemi,4,1,90
+EX045,CS408,Simulacija i modelovanje,4,2,90
+EX046,CS409,Racunska inteligencija,4,1,120
+EX047,CS410,Kvantitativna analiza podataka,4,2,120
+EX048,CS411,Upravljanje projektima,4,1,90
+EX049,CS412,Istrazivacke metode,4,2,120
+EX050,CS413,Projektna praksa,4,1,90

@@ -1,0 +1,51 @@
+algorithm,exam_id,course_code,course_name,registered_students,period_id,day,day_name,slot,room_id,room_name,capacity,room_capacity
+hill_climbing,EX001,CS101,Uvod u programiranje,21,P09,3,Wednesday,1,RM07,Laboratorija D1,22,22
+hill_climbing,EX002,CS102,Matematika 1,19,P08,2,Tuesday,4,RM08,Laboratorija D2,20,20
+hill_climbing,EX003,CS103,Matematika 2,23,P16,4,Thursday,4,RM01,Racunarski kabinet A1,24,24
+hill_climbing,EX004,CS104,Diskretne strukture,23,P01,1,Monday,1,RM01,Racunarski kabinet A1,24,24
+hill_climbing,EX005,CS105,Osnove informacionih sistema,23,P05,2,Tuesday,1,RM01,Racunarski kabinet A1,24,24
+hill_climbing,EX006,CS106,Arhitektura racunara,20,P02,1,Monday,2,RM01,Racunarski kabinet A1,24,24
+hill_climbing,EX007,CS107,Programiranje 2,23,P18,5,Friday,2,RM01,Racunarski kabinet A1,24,24
+hill_climbing,EX008,CS108,Verovatnoca i statistika,21,P20,5,Friday,4,RM07,Laboratorija D1,22,22
+hill_climbing,EX009,CS109,Operativni sistemi,20,P06,2,Tuesday,2,RM08,Laboratorija D2,20,20
+hill_climbing,EX010,CS110,Baze podataka,21,P15,4,Thursday,3,RM10,Seminarska sala F1,26,26
+hill_climbing,EX011,CS111,Objektno orijentisano programiranje,24,P13,4,Thursday,1,RM09,Amfiteatar E1,90,90
+hill_climbing,EX012,CS112,Web tehnologije,27,P11,3,Wednesday,3,RM02,Racunarski kabinet A2,28,28
+hill_climbing,EX013,CS201,Algoritmi i strukture podataka,18,P12,3,Wednesday,4,RM08,Laboratorija D2,20,20
+hill_climbing,EX014,CS202,Softversko inzenjerstvo,22,P07,2,Tuesday,3,RM07,Laboratorija D1,22,22
+hill_climbing,EX015,CS203,Racunarske mreze,13,P20,5,Friday,4,RM08,Laboratorija D2,20,20
+hill_climbing,EX016,CS204,Interakcija covek racunar,19,P03,1,Monday,3,RM08,Laboratorija D2,20,20
+hill_climbing,EX017,CS205,Internet programiranje,27,P17,5,Friday,1,RM02,Racunarski kabinet A2,28,28
+hill_climbing,EX018,CS206,Projektovanje baza podataka,22,P19,5,Friday,3,RM07,Laboratorija D1,22,22
+hill_climbing,EX019,CS207,Analiza i dizajn sistema,22,P02,1,Monday,2,RM07,Laboratorija D1,22,22
+hill_climbing,EX020,CS208,Programski jezici,21,P08,2,Tuesday,4,RM07,Laboratorija D1,22,22
+hill_climbing,EX021,CS209,Mobilno programiranje,17,P15,4,Thursday,3,RM08,Laboratorija D2,20,20
+hill_climbing,EX022,CS210,Uvod u vestacku inteligenciju,20,P14,4,Thursday,2,RM08,Laboratorija D2,20,20
+hill_climbing,EX023,CS211,Sigurnost informacionih sistema,24,P13,4,Thursday,1,RM01,Racunarski kabinet A1,24,24
+hill_climbing,EX024,CS212,Distribuirani sistemi,24,P10,3,Wednesday,2,RM01,Racunarski kabinet A1,24,24
+hill_climbing,EX025,CS213,Numericke metode,23,P04,1,Monday,4,RM01,Racunarski kabinet A1,24,24
+hill_climbing,EX026,CS301,Masinsko ucenje,18,P18,5,Friday,2,RM08,Laboratorija D2,20,20
+hill_climbing,EX027,CS302,Data mining,27,P01,1,Monday,1,RM02,Racunarski kabinet A2,28,28
+hill_climbing,EX028,CS303,Optimizacioni algoritmi,16,P08,2,Tuesday,4,RM01,Racunarski kabinet A1,24,24
+hill_climbing,EX029,CS304,Teorija grafova,18,P17,5,Friday,1,RM08,Laboratorija D2,20,20
+hill_climbing,EX030,CS305,Cloud racunarstvo,29,P05,2,Tuesday,1,RM06,Ucionica C3,32,32
+hill_climbing,EX031,CS306,DevOps osnove,19,P16,4,Thursday,4,RM08,Laboratorija D2,20,20
+hill_climbing,EX032,CS307,Obrada prirodnog jezika,24,P07,2,Tuesday,3,RM01,Racunarski kabinet A1,24,24
+hill_climbing,EX033,CS308,Prepoznavanje obrazaca,29,P20,5,Friday,4,RM06,Ucionica C3,32,32
+hill_climbing,EX034,CS309,Napredne baze podataka,20,P11,3,Wednesday,3,RM08,Laboratorija D2,20,20
+hill_climbing,EX035,CS310,Softverska arhitektura,19,P03,1,Monday,3,RM07,Laboratorija D1,22,22
+hill_climbing,EX036,CS311,Analitika podataka,24,P15,4,Thursday,3,RM09,Amfiteatar E1,90,90
+hill_climbing,EX037,CS312,Vizuelizacija podataka,19,P13,4,Thursday,1,RM08,Laboratorija D2,20,20
+hill_climbing,EX038,CS401,Projektovanje inteligentnih sistema,16,P14,4,Thursday,2,RM07,Laboratorija D1,22,22
+hill_climbing,EX039,CS402,Napredna vestacka inteligencija,19,P01,1,Monday,1,RM07,Laboratorija D1,22,22
+hill_climbing,EX040,CS403,Sistemi preporuke,18,P11,3,Wednesday,3,RM03,Amfiteatar B1,120,120
+hill_climbing,EX041,CS404,Planiranje i rasporedjivanje,17,P06,2,Tuesday,2,RM07,Laboratorija D1,22,22
+hill_climbing,EX042,CS405,Robusna optimizacija,18,P18,5,Friday,2,RM04,Ucionica C1,40,40
+hill_climbing,EX043,CS406,Multiagentni sistemi,21,P16,4,Thursday,4,RM05,Ucionica C2,36,36
+hill_climbing,EX044,CS407,Ekspertski sistemi,18,P04,1,Monday,4,RM07,Laboratorija D1,22,22
+hill_climbing,EX045,CS408,Simulacija i modelovanje,17,P20,5,Friday,4,RM01,Racunarski kabinet A1,24,24
+hill_climbing,EX046,CS409,Racunska inteligencija,15,P13,4,Thursday,1,RM07,Laboratorija D1,22,22
+hill_climbing,EX047,CS410,Kvantitativna analiza podataka,20,P10,3,Wednesday,2,RM08,Laboratorija D2,20,20
+hill_climbing,EX048,CS411,Upravljanje projektima,15,P02,1,Monday,2,RM08,Laboratorija D2,20,20
+hill_climbing,EX049,CS412,Istrazivacke metode,15,P19,5,Friday,3,RM09,Amfiteatar E1,90,90
+hill_climbing,EX050,CS413,Projektna praksa,20,P07,2,Tuesday,3,RM03,Amfiteatar B1,120,120
